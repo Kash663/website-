@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Just Mix It</title>
+<meta name="claude:search" content="Home page preview for Just Mix It, an RMC and construction chemicals business. Yellow, black and white design with a video banner placeholder, expandable product list and About, Achievements and Contact views.">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffc900;--k:#0c0c0d;--c:#161618;--l:#2a2a2e;--m:#b9b7b0;--w:#f7f5ef;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--k);color-scheme:dark;scroll-behavior:smooth}
+*{box-sizing:inherit;margin:0}
+body{font:16px/1.75 Manrope,system-ui,sans-serif;background:var(--k);color:var(--w)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+h1,h2,h3,.tag,footer strong{font-family:'Libre Baskerville',Georgia,serif}
+.wrap{max-width:1000px;margin:auto;padding-inline:20px}
+header{display:contents}
+.logo{display:block;max-width:600px;margin:auto;padding:14px 16px}
+.logo img,figure img{display:block;width:100%;height:auto}
+.logo img{border-radius:10px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding:10px 8px;background:rgba(12,12,13,.88);backdrop-filter:blur(12px);border-block:1px solid var(--l);font-size:13px;font-weight:700}
+nav a{padding:6px 11px;border-radius:99px}
+nav a:hover{color:var(--y)}
+nav a[aria-current]{background:var(--y);color:var(--k)}
+.hero{min-height:max(560px,80vh);display:flex;align-items:flex-end;position:relative;overflow:hidden;background:var(--c)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 15%,rgba(12,12,13,.7) 55%,var(--k))}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:44px}
+h1{font-size:clamp(34px,7vw,66px);line-height:1.15;margin:10px 0 14px}
+h1 strong{display:block;color:var(--y)}
+.tag{font-size:clamp(17px,3vw,24px);line-height:1.5;color:var(--w)}
+.hero .wrap>p:not(.tag){max-width:520px;color:#ddd}
+.btn{display:inline-block;margin:22px 10px 0 0;padding:13px 26px;border-radius:99px;background:var(--y);color:var(--k);font-weight:800;border:1px solid var(--y)}
+.btn.alt{background:transparent;color:var(--w);border-color:#888}
+section{padding-block:56px}
+h2{font-size:clamp(28px,5vw,40px);line-height:1.25;margin-bottom:28px}
+h2:after{content:"";display:block;width:56px;height:3px;background:var(--y);margin-top:14px}
+h3{color:var(--y);font-size:19px;line-height:1.5;margin:40px 0 12px;padding-top:28px;border-top:1px solid var(--l)}
+#list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start;counter-reset:p}
+details{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:0 18px;counter-increment:p}
+details:hover,details[open]{border-color:var(--y)}
+summary{cursor:pointer;display:flex;gap:14px;align-items:center;padding:18px 0;font-weight:700;line-height:1.45;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:counter(p,decimal-leading-zero);color:var(--y);font-size:13px}
+summary:after{content:"+";margin-left:auto;color:var(--y);font-size:24px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{border-top:1px solid var(--l);padding:14px 0 18px;color:var(--m);font-size:14px}
+details p strong{color:var(--w)}
+.view{display:none;min-height:60vh}
+.view.on{display:block}
+#v-about,#v-achievements,#v-contact{max-width:760px}
+#v-about p{margin-bottom:14px;color:var(--m)}
+#v-about figure p,figcaption{color:var(--w)}
+figure{max-width:300px;margin:0 auto 40px;text-align:center}
+figure img{border-radius:18px;border:1px solid var(--y);padding:6px}
+figcaption{margin-top:14px}
+#v-achievements>p,#v-contact>p{background:var(--c);border:1px solid var(--l);border-left:3px solid var(--y);border-radius:12px;padding:20px;margin-bottom:14px;overflow-wrap:anywhere}
+#v-contact a{color:var(--y)}
+footer{border-top:3px solid var(--y);background:var(--c);text-align:center;padding:40px 20px;color:var(--m)}
+footer strong{display:block;font-size:22px;color:var(--y)}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <a class="logo" href="#home"><img src="logo.jpg" alt="Just Mix-It Construction Chemicals, 9890132260, 8591859859"></a>
+ <nav><a href="#home">Home</a><a href="#about">About us</a><a href="#achievements">Achievements</a><a href="#contact">Contact us</a></nav>
+</header>
+<main>
+<div class="view on" id="v-home">
+ <div class="hero"><video id="bg" src="background.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="wrap"><p class="tag">Engineered to Endure</p><p class="tag">Strong Mix, Longer Fix</p><h1>Welcome to <strong>Just Mix It</strong></h1><p>RMC and construction chemicals for stronger mixing and cement work.</p><a class="btn" href="#contact">Get a quote</a><a class="btn alt" href="tel:+919890132260">Call now</a></div>
+ </div>
+ <section class="wrap"><h2>Our products</h2><div id="list"></div></section>
+</div>
+<section class="view wrap" id="v-about"><h2>Know about us</h2>
+<figure><img src="founder.jpg" alt="Kirankumar Nandkishor Sarda"><figcaption><strong>Kirankumar Nandkishor Sarda</strong><br>Founder of Just Mix It</figcaption></figure>
+<h2>The Journey of Just Mix It</h2>
+<p><em>From a Small Beginning to a Growing Presence in the Construction Chemicals Industry</em></p>
+<h3>Chapter 1: The Beginning of Our Journey (2011–2012)</h3>
+<p>On 11 October 2011, we began manufacturing water-reducing products in Ahilyanagar, Maharashtra. Our journey started with a simple yet promising product: a hardener for paver blocks, designed to reduce their setting time.</p>
+<p>In 2012, we introduced this product in Pune. Gradually, we expanded our product range by adding integral waterproofing compounds and SBR to serve the growing requirements of the construction industry.</p>
+<p>This marked the beginning of our journey in the construction chemicals market.</p>
+<h3>Chapter 2: Building Our Foundation</h3>
+<p>The first two years were encouraging, and our business progressed well. However, as time passed, competition increased, with several competitors introducing different formulations into the market.</p>
+<p>Instead of stepping back, we adapted to the changing market conditions. We appointed a manager to handle our Pune operations and strengthened our distribution network by adding another distributor in Nashik, who delivered excellent results.</p>
+<p>These developments helped us establish a stronger presence in the market and taught us the importance of adapting to changing business conditions.</p>
+<h3>Chapter 3: Exploring New Opportunities – The RMC Industry (2016)</h3>
+<p>In 2016, we came across an emerging opportunity in the Ready-Mix Concrete (RMC) industry, where the demand for admixtures was significant.</p>
+<p>One customer placed their trust in us, giving us the opportunity to develop our first admixture product specifically for their requirements.</p>
+<p>This became an important turning point for our business, as we entered a new product segment while continuing to serve our existing hardener customers.</p>
+<p>It was the beginning of another chapter of learning, experimentation, and expansion.</p>
+<h3>Chapter 4: A New Beginning After the Pandemic (2019–2023)</h3>
+<p>The coronavirus pandemic in 2019–2020 disrupted our business operations in Pune. During this challenging period, we returned to Ahilyanagar and redirected our efforts towards the local market.</p>
+<p>We gradually connected with promising construction customers and RMC plants in the region.</p>
+<p>The initial phase was primarily about survival and rebuilding our business. However, with continuous efforts and determination, things began improving. By 2023, we were steadily moving forward and gaining confidence in our local market.</p>
+<h3>Chapter 5: The Setback That Became a Lesson (2023–2024)</h3>
+<p>Every business journey has its difficult moments, and 2023 brought one of our biggest challenges.</p>
+<p>Due to an incorrect chemical formulation being supplied, approximately five customers faced problems with their material. As a result, the material was lost, payments remained unsettled, and we lost those five RMC plants as customers.</p>
+<p>Finding the right solution was not easy. It took us nearly a year of continuous efforts and experimentation to overcome the problem.</p>
+<p>However, this experience taught us one of the most valuable lessons in our journey.</p>
+<p>We realised that consultants may provide around 70% of a formulation, but achieving the remaining perfection requires our own understanding, practical knowledge, and continuous trial and error.</p>
+<p>This setback strengthened our belief in research, experimentation, and developing our own technical expertise.</p>
+<h3>Chapter 6: The Comeback and a New Milestone (2025–2026)</h3>
+<p>From 2025 onwards, our business began flourishing again. The lessons learned from previous challenges helped us move forward with greater confidence and a stronger understanding of our products and customers.</p>
+<p>This year, we are proud to achieve an important milestone in our journey: completing our first ₹1 crore target.</p>
+<p>It has taken nearly 14–15 years of hard work, patience, learning, and continuous effort to reach this stage.</p>
+<p>For us, this achievement is not just a milestone; it represents the dedication and perseverance behind everything we have built.</p>
+<p>With this renewed confidence, we have set our next target at ₹2.5 crore.</p>
+<h3>Chapter 7: Taking Our Products Beyond India – Our Export Journey</h3>
+<p>Alongside our growth in the Indian market, we have also explored opportunities internationally.</p>
+<p>In 2017, with the support of my younger brother, we successfully exported our hardener and admixture products to Uganda.</p>
+<p>Later, in 2022, we expanded our export activities to Tanzania, where we supplied approximately 20 tonnes of products and received a very positive response.</p>
+<p>Although the international market presented promising opportunities, we realised that developing a sustainable presence there required considerable marketing and operational support.</p>
+<p>After evaluating the situation, we decided to concentrate our efforts where we saw greater opportunities for long-term growth.</p>
+<h3>Chapter 8: Looking Ahead – Our Vision for the Future</h3>
+<p>Throughout this journey, we have experienced growth, competition, setbacks, experimentation, and valuable learning experiences.</p>
+<p>Each stage has contributed something important to our understanding of the construction chemicals industry.</p>
+<p>Today, we see tremendous opportunities in the Indian market, and that is where we intend to direct our primary focus.</p>
+<p>Our journey has been built on continuous learning, customer relationships, product development, and the determination to keep moving forward.</p>
+<p>This is not just the story of how we started a business. It is the story of how we learned, adapted, overcame challenges, and continued to grow.</p>
+<p>And this journey is still continuing.</p></section>
+<section class="view wrap" id="v-achievements"><h2>Achievements</h2><p><strong>2017:</strong> Exported 20 tons to Uganda.</p><p><strong>2022:</strong> Exported 20 tons to Tanzania.</p></section>
+<section class="view wrap" id="v-contact"><h2>Contact us</h2><p>Phone: <a href="tel:+919890132260">+91 98901 32260</a><br>Email: <a href="mailto:kiransarda3176@rediffmail.com">kiransarda3176@rediffmail.com</a></p><p>Factory address: G-13/2, MIDC, Ahilyanagar – 414111</p></section>
+</main>
+<footer><p>Visit again</p><strong>Building Dreams since 2011</strong></footer>
+<script>
+const products=[
+["Polysulphide Sealants for RMC",{"Areas of application":"Sealing expansion, construction and floor joints; civil structures such as bridges, water-retaining structures and concrete roads","Packaging":"26 kg bucket"}],
+["Hardener (for Colour)",{"Application":"Specifically designed for paver blocks","Useful in":"Paver blocks, cement tiles","Packaging":"65 kg and 250 kg drums"}],
+["Hardener (Melamine)",{"Application":"Used for cement blocks and paver blocks","Useful in":"Cement blocks, paver blocks, cement tiles","Packaging":"250 kg and 300 kg drums"}],
+["Water Reducing Admixture",{"Useful in":"Cement blocks, concrete pipes, cement tiles","Packaging":"220 kg and 250 kg drums"}],
+["LWC (Liquid Waterproofing Compound) for M20",{"Description":"An integral liquid waterproofing admixture for concrete and cement mortar","Base":"Fatty acid","Total solid content":"35 ± 1%","Specific gravity":"1.06 ± 0.02","pH":"High alkaline","Areas of application":"Concrete and sand-cement mortar, basements, roof slabs and screeds, water-retaining structures, external plastering, bathrooms and balconies, water tanks, sumps and drains","Packaging":"200 ml; 1, 5, 20, 50, 100 and 200 litres"}],
+["SBR Super Latex",{"Total solid content":"55 ± 2%","pH":"8–9","Specific gravity":"Approximately 1.00","Coverage":"22–25 sq.ft/kg for 2 coats","Cement : SBR : Water":"1:1:5 (approximately)","Areas of application":"Waterproofing of terraces, toilets and roofs; masonry walls; sloping RCC roofs; repairs to RCC members; waterproofing and repair mortars and concrete","Packaging":"200 g; 1, 5, 20, 50 and 200 kg"}],
+["Concrete Remover",{"Areas of application":"RMC plant mixers, RMC truck mixers and other places where chipping of concrete is required","Packaging":"50 and 200 litres"}],
+["SP-500 for M15–M40",{"Physical state":"Liquid","Colour":"Dark red wine","Odour":"Slight/faint","Specific gravity":"1.24–1.27","Base":"Nafta base","Areas of application":"Precast concrete at job sites, prestressed concrete, sprayed concrete","Other variants":"SP-400, SP-430, SP-440, SP-600","Packaging":"250 kg and 275 kg drums"}],
+["KNS-300 for M20–M65",{"Category":"High range water-reducing admixture (aqueous solution)","Appearance":"Viscous liquid","Colour":"Light brown","Density at 20°C":"Approximately 1.08–1.10","pH value":"Approximately 6.8","Base":"PCE","Areas of application":"Precast concrete at job sites, prestressed concrete, sprayed concrete","Other variants":"KNS-200, KNS-400","Packaging":"230 kg and 240 kg drums"}],
+["Retarder",{"Description":"Slows the hydration between cement and water, prolonging workability and setting time and preventing premature hardening during long transit or hot weather","Dosage":"Contact us"}],
+["Concrete Curing Compound",{"Category":"Wax-based curing compound","Areas of application":"Any cementitious surface construction"}],
+["Accelerator",{"Area of application":"For block water in new and old source of water"}],
+["Glass Concrete Fiber",{"Description":"A reinforcement fiber offering superior tensile strength, impact resistance and crack resistance compared with standard concrete","Benefits":"Superior tensile strength; improved impact and crack resistance; high resistance to harsh weather, chemicals and corrosion; helps ensure long-lasting concrete performance"}]
+];
+document.getElementById("list").innerHTML=products.map(([n,d])=>`<details name="p"><summary>${n}</summary><p>${Object.entries(d).map(([k,v])=>`<strong>${k}:</strong> ${v}`).join("<br>")}</p></details>`).join("");
+function show(){
+ const h=location.hash.slice(1);
+ const v=["about","achievements","contact"].includes(h)?h:"home";
+ document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
+ document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ scrollTo(0,0);
+}
+addEventListener("hashchange",show);show();
+const bg=document.getElementById("bg");bg.muted=true;
+const play=()=>bg.play().catch(()=>{});
+["visibilitychange","hashchange","touchstart","click"].forEach(e=>document.addEventListener(e,play,{passive:true}));
+addEventListener("hashchange",play);play();
+</script>
+</body>
+</html>
